@@ -1,38 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Screenshots
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## Screenshots
+<img width="1595" height="742" alt="Screenshot from 2025-09-01 15-55-44" src="https://github.com/user-attachments/assets/ee8a62ac-1550-4a69-bf27-873769886423" />
+<img width="1595" height="742" alt="Screenshot from 2025-09-01 15-56-04" src="https://github.com/user-attachments/assets/eb6675e7-2128-48f6-890d-2747603e6aea" />
+<img width="1595" height="742" alt="Screenshot from 2025-09-01 15-56-17" src="https://github.com/user-attachments/assets/5c155edb-c5f3-4bf8-9882-bb4c20ca6e25" />
+<img width="1595" height="742" alt="Screenshot from 2025-09-01 15-57-21" src="https://github.com/user-attachments/assets/e453f6c6-e358-4332-8a44-bc3390595fc9" />
+<img width="1595" height="742" alt="Screenshot from 2025-09-01 15-57-29" src="https://github.com/user-attachments/assets/429f71db-5048-462e-ad25-1dc491831a21" />
